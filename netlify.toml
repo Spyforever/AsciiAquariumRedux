@@ -1,0 +1,4 @@
+# File: netlify.toml
+[[edge_functions]]
+  function = "block-direct"
+  path = "/*"
